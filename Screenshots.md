@@ -1,0 +1,5 @@
+![home screen](https://i.postimg.cc/7LvxNKpX/Screenshot-1629609879.png)
+![Edit drink event](https://i.postimg.cc/hvm0P5pg/Screenshot-1629610558.png)
+![Navigation Drawer](https://i.postimg.cc/kgQWHSh1/Screenshot-1629610447.png)
+![Preferences](https://i.postimg.cc/J4vWFDBk/Screenshot-1629610735.png)
+![Statistics](https://i.postimg.cc/W3H94rVm/Screenshot-1629610861.png)
